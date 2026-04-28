@@ -2,7 +2,7 @@
 
 ### 🏠 Home Page (Navigation Hub)
 
-![Home Page](amazon-sales-analytics-sprint4-optimization-forecasting/images/home.png)
+![Home Page](amazon-sales-analytics-optimization-forecasting/images/home.png)
 
 The entry point of the dashboard is designed as a **navigation hub**, allowing users to quickly access different analytical layers of the system:
 
